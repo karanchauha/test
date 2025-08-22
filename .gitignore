@@ -1,0 +1,68 @@
+# Node
+node_modules/
+# npm cache
+.npm
+# pnpm store
+.pnpm-store/
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (secrets, keys, credentials)
+.env
+.env.*.local
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+lib-cov/
+
+# TypeScript
+*.tsbuildinfo
+
+# Runtime / process files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Test / temporary
+tmp/
+temp/
+*.temp
+*.tmp
+
+# Optional: serverless / function frameworks
+.serverless/
+.vercel/
+.now/
+
+# Misc
+coverage/
+reports/
+*.gz
+*.zip
+
+# Optional: ignore local dotenv overrides or editor backups
+*.local
+*.swp
